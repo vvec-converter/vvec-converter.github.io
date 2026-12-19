@@ -13,8 +13,6 @@
 🔗 **sourceforge**  
 [https://sourceforge.net/projects/vvc-conventer/](https://sourceforge.net/projects/vvc-conventer/)
 
-🔗 **www.justinfo.si**  
-[https://www.justinfo.si/vvc-converter/](https://www.justinfo.si/vvc-converter/)
 
 🔗 **t.me**  
 [https://t.me/justinfo_group](https://t.me/justinfo_group)
