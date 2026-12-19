@@ -13,13 +13,6 @@
 🔗 **sourceforge**  
 [https://sourceforge.net/projects/vvc-conventer/](https://sourceforge.net/projects/vvc-conventer/)
 
-
-🔗 **t.me**  
-[https://t.me/justinfo_group](https://t.me/justinfo_group)
-
-🔗 **t.me**  
-[https://t.me/s/justinfo_group](https://t.me/s/justinfo_group)
-
 🔗 **t.me vvc_converter**  
 [https://t.me/vvc_converter](https://t.me/vvc_converter)
 
